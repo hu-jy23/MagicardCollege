@@ -1,0 +1,13 @@
+# Ignore captured data and large artifacts
+data/
+/data/
+
+# Python cache/venv (optional convenience)
+__pycache__/
+*.pyc
+.venv/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/

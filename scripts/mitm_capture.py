@@ -158,8 +158,14 @@ def launch_browser(url: str, proxy: str, prefer_system: bool = False) -> subproc
     # 回退方案：系统默认浏览器（需手动设置系统代理或浏览器内代理扩展）
     try:
         if system == "windows":
-            # 使用 cmd 启动默认浏览器
-            return subprocess.Popen(["cmd", "/c", "start", "", url])
+            # Windows: 优先使用 os.startfile 打开默认浏览器，避免 URL 中的 & 被 cmd 解释
+            try:
+                os.startfile(url)  # type: ignore[attr-defined]
+                return None
+            except Exception:
+                # 兜底：使用 start，并对 URL 进行显式引用
+                quoted = f'"{url}"'
+                return subprocess.Popen(["cmd", "/c", "start", "", quoted])
         elif system == "darwin":
             open_cmd = shutil.which("open")
             if open_cmd:
