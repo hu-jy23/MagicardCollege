@@ -1,0 +1,33 @@
+
+@font-face {
+  font-family: 'garb-solid-ui-p9q1vbjswjn';
+  src:
+    url('https://s1.hdslb.com/bfs/svg-next/font/2024-11-12/garb-solid-ui-p9q1vbjswjn-colrv0.woff') format("woff"),
+    url('https://s1.hdslb.com/bfs/svg-next/font/2024-11-12/garb-solid-ui-p9q1vbjswjn.ttf') format('truetype');
+  src:
+    url('https://s1.hdslb.com/bfs/svg-next/font/2024-11-12/garb-solid-ui-p9q1vbjswjn.woff2') format("woff2") tech(color-COLRv1),
+    url('https://s1.hdslb.com/bfs/svg-next/font/2024-11-12/garb-solid-ui-p9q1vbjswjn-colrv0.woff') format("woff"),
+    url('https://s1.hdslb.com/bfs/svg-next/font/2024-11-12/garb-solid-ui-p9q1vbjswjn.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+.sic-BDC-arrow_back_left_line::after {
+  font-family: 'garb-solid-ui-p9q1vbjswjn';
+  content: '\e000';
+  text-rendering: geometricPrecision;
+}
+.sic-BDC-xmark_close_line::after {
+  font-family: 'garb-solid-ui-p9q1vbjswjn';
+  content: '\e001';
+  text-rendering: geometricPrecision;
+}
+.sic-BDC-magnifier_search_line::after {
+  font-family: 'garb-solid-ui-p9q1vbjswjn';
+  content: '\e002';
+  text-rendering: geometricPrecision;
+}
+.sic-BDC-arrow_forward_right_line::after {
+  font-family: 'garb-solid-ui-p9q1vbjswjn';
+  content: '\e003';
+  text-rendering: geometricPrecision;
+}
